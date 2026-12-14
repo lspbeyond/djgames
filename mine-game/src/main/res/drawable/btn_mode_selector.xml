@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 选中状态（凹陷，蓝色背景） -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <solid android:color="#2196F3" />
+            <stroke android:width="1dp" android:color="#1976D2" />
+            <!-- 凹陷效果：深色在上方和左侧 -->
+            <padding android:left="2dp" android:top="2dp" android:right="0dp" android:bottom="0dp" />
+        </shape>
+    </item>
+    
+    <!-- 正常状态（凸起，浅色背景） -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="4dp" />
+            <solid android:color="#EEEEEE" />
+            <stroke android:width="1dp" android:color="#CCCCCC" />
+            <!-- 凸起效果：浅色在上方和左侧 -->
+            <padding android:left="0dp" android:top="0dp" android:right="2dp" android:bottom="2dp" />
+        </shape>
+    </item>
+</selector>

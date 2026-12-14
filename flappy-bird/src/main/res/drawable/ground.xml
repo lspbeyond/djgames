@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="100dp"
+    android:viewportWidth="400"
+    android:viewportHeight="100">
+    
+    <!-- 地面基础 -->
+    <path
+        android:fillColor="#8BC34A"
+        android:pathData="M0,20 L400,20 L400,100 L0,100 Z" />
+    
+    <!-- 地面草丛纹理 -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M0,20 L400,20 L400,30 L0,30 Z" />
+    
+    <!-- 泥土层 -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M0,40 L400,40 L400,100 L0,100 Z" />
+    
+    <!-- 草丛装饰 -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M0,20 Q10,15 20,20 Q30,15 40,20 Q50,15 60,20 Q70,15 80,20 Q90,15 100,20 Q110,15 120,20 Q130,15 140,20 Q150,15 160,20 Q170,15 180,20 Q190,15 200,20 Q210,15 220,20 Q230,15 240,20 Q250,15 260,20 Q270,15 280,20 Q290,15 300,20 Q310,15 320,20 Q330,15 340,20 Q350,15 360,20 Q370,15 380,20 Q390,15 400,20 L400,30 L0,30 Z" />
+</vector> 

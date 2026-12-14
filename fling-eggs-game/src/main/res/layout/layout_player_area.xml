@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_player_area"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:padding="12dp">
+
+    <!-- 玩家头像 -->
+    <ImageView
+        android:id="@+id/ivPlayerAvatar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="12dp"
+        android:background="@drawable/bg_avatar"
+        android:contentDescription="玩家头像"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_player_default" />
+
+    <!-- 玩家信息 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvPlayerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="玩家"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvCardCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="27张"
+            android:textColor="@color/white"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <!-- 状态指示器 -->
+    <View
+        android:id="@+id/vPlayerStatus"
+        android:layout_width="12dp"
+        android:layout_height="12dp"
+        android:background="@drawable/bg_status_inactive"
+        android:layout_marginStart="8dp" />
+
+    <!-- 最后出牌 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLastCards"
+        android:layout_width="100dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="8dp"
+        android:orientation="horizontal"
+        tools:listitem="@layout/item_card_mini" />
+
+</LinearLayout>

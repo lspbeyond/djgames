@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">大简离线小游戏集合</string>
+    
+    <!-- 分类名称 -->
+    <string name="category_hot">热门</string>
+    <string name="category_casual">休闲</string>
+    <string name="category_puzzle">益智</string>
+    <string name="category_card">棋牌</string>
+    <string name="category_adventure">闯关</string>
+    <string name="category_action">动作</string>
+    <string name="category_sports">体育</string>
+    <string name="category_shooting">射击</string>
+    <string name="category_adventure_rpg">冒险</string>
+    <string name="category_strategy">策略</string>
+    <string name="category_girls">女生</string>
+    <string name="category_children">儿童</string>
+    
+    <!-- 界面文字 -->
+    <string name="no_games">暂无游戏</string>
+    <string name="loading">加载中...</string>
+    <string name="error_loading_games">加载游戏失败</string>
+    <string name="search_games">搜索游戏...</string>
+    
+    <!-- 游戏相关 -->
+    <string name="start_game">开始游戏</string>
+    <string name="game_loading">游戏加载中...</string>
+    <string name="game_error">游戏启动失败</string>
+</resources> 

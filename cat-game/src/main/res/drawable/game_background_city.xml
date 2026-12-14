@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- 天空背景 -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#87CEEB"
+                android:centerColor="#ADD8E6"
+                android:endColor="#B0E0E6" />
+        </shape>
+    </item>
+    
+    <!-- 云朵装饰 -->
+    <item android:top="20dp" android:left="50dp">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFF" />
+            <size android:width="80dp" android:height="40dp" />
+        </shape>
+    </item>
+    
+    <item android:top="10dp" android:left="200dp">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFF" />
+            <size android:width="60dp" android:height="30dp" />
+        </shape>
+    </item>
+    
+    <item android:top="40dp" android:left="300dp">
+        <shape android:shape="oval">
+            <solid android:color="#FFFFFF" />
+            <size android:width="70dp" android:height="35dp" />
+        </shape>
+    </item>
+    
+    <!-- 远景建筑物 -->
+    <item android:bottom="300dp" android:left="20dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#6495ED" />
+            <size android:width="40dp" android:height="150dp" />
+        </shape>
+    </item>
+    
+    <item android:bottom="300dp" android:left="80dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#4169E1" />
+            <size android:width="50dp" android:height="180dp" />
+        </shape>
+    </item>
+    
+    <item android:bottom="300dp" android:left="150dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#5A7FBF" />
+            <size android:width="35dp" android:height="120dp" />
+        </shape>
+    </item>
+    
+    <item android:bottom="300dp" android:left="200dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#6495ED" />
+            <size android:width="60dp" android:height="200dp" />
+        </shape>
+    </item>
+    
+    <!-- 水塔 -->
+    <item android:bottom="300dp" android:right="50dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#4682B4" />
+            <size android:width="8dp" android:height="80dp" />
+        </shape>
+    </item>
+    
+    <item android:bottom="350dp" android:right="35dp">
+        <shape android:shape="oval">
+            <solid android:color="#5F9EA0" />
+            <size android:width="40dp" android:height="30dp" />
+        </shape>
+    </item>
+    
+    <!-- 工厂烟囱 -->
+    <item android:bottom="300dp" android:left="120dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#708090" />
+            <size android:width="12dp" android:height="100dp" />
+        </shape>
+    </item>
+    
+    <!-- 烟雾效果 -->
+    <item android:bottom="420dp" android:left="115dp">
+        <shape android:shape="oval">
+            <solid android:color="#D3D3D3" />
+            <size android:width="20dp" android:height="15dp" />
+        </shape>
+    </item>
+    
+    <item android:bottom="440dp" android:left="110dp">
+        <shape android:shape="oval">
+            <solid android:color="#DCDCDC" />
+            <size android:width="25dp" android:height="18dp" />
+        </shape>
+    </item>
+    
+    <!-- 地面分割线 -->
+    <item android:bottom="300dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#2F4F4F" />
+            <size android:height="2dp" />
+        </shape>
+    </item>
+    
+    <!-- 灰色地面 -->
+    <item android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#808080" />
+            <size android:height="300dp" />
+        </shape>
+    </item>
+    
+    <!-- 地面阴影效果 -->
+    <item android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#00808080"
+                android:endColor="#40696969" />
+            <size android:height="50dp" />
+        </shape>
+    </item>
+    
+    <!-- 左侧垃圾桶（倾倒的） -->
+    <item android:bottom="80dp" android:left="50dp">
+        <rotate android:fromDegrees="45">
+            <shape android:shape="oval">
+                <solid android:color="#A0A0A0" />
+                <size android:width="40dp" android:height="20dp" />
+            </shape>
+        </rotate>
+    </item>
+    
+    <!-- 橙色液体 -->
+    <item android:bottom="70dp" android:left="80dp">
+        <shape android:shape="oval">
+            <solid android:color="#FF8C00" />
+            <size android:width="30dp" android:height="15dp" />
+        </shape>
+    </item>
+    
+    <!-- 中间的绿色垃圾桶 -->
+    <item android:bottom="120dp" android:left="180dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#228B22" />
+            <corners android:radius="8dp" />
+            <size android:width="35dp" android:height="50dp" />
+        </shape>
+    </item>
+    
+    <!-- 绿色垃圾桶盖子 -->
+    <item android:bottom="160dp" android:left="175dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#006400" />
+            <corners android:radius="4dp" />
+            <size android:width="45dp" android:height="12dp" />
+        </shape>
+    </item>
+    
+    <!-- 右侧白色桶（漏水） -->
+    <item android:bottom="100dp" android:right="80dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#F5F5F5" />
+            <corners android:radius="6dp" />
+            <size android:width="32dp" android:height="45dp" />
+        </shape>
+    </item>
+    
+    <!-- 白色桶的蓝色液体 -->
+    <item android:bottom="85dp" android:right="75dp">
+        <shape android:shape="oval">
+            <solid android:color="#00BFFF" />
+            <size android:width="40dp" android:height="20dp" />
+        </shape>
+    </item>
+    
+    <!-- 蓝色液体滴落效果 -->
+    <item android:bottom="80dp" android:right="85dp">
+        <shape android:shape="oval">
+            <solid android:color="#00BFFF" />
+            <size android:width="8dp" android:height="12dp" />
+        </shape>
+    </item>
+    
+    <item android:bottom="75dp" android:right="88dp">
+        <shape android:shape="oval">
+            <solid android:color="#00BFFF" />
+            <size android:width="6dp" android:height="8dp" />
+        </shape>
+    </item>
+    
+</layer-list> 

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 游戏背景色 -->
+    <color name="game_background">#0F4A2D</color>
+    
+    <!-- 牌桌颜色 -->
+    <color name="table_green">#2E7D52</color>
+    <color name="table_dark_green">#1B5E20</color>
+    
+    <!-- 卡牌颜色 -->
+    <color name="card_white">#FFFFFF</color>
+    <color name="card_red">#F44336</color>
+    <color name="card_black">#212121</color>
+    <color name="card_selected">#FFD700</color>
+    <color name="card_level">#FF9800</color>
+    
+    <!-- 按钮颜色 -->
+    <color name="button_play">#4CAF50</color>
+    <color name="button_play_pressed">#388E3C</color>
+    <color name="button_pass">#F44336</color>
+    <color name="button_pass_pressed">#C62828</color>
+    
+    <!-- 玩家状态颜色 -->
+    <color name="status_active">#4CAF50</color>
+    <color name="status_inactive">#9E9E9E</color>
+    <color name="status_thinking">#FF9800</color>
+    <color name="status_finished">#2196F3</color>
+    
+    <!-- 文字颜色 -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_secondary">#B0BEC5</color>
+    
+    <!-- 背景颜色 -->
+    <color name="bg_player_area">#2E7D52</color>
+    <color name="bg_center_table">#1B5E20</color>
+    <color name="bg_message">#37474F</color>
+    
+    <!-- 半透明颜色 -->
+    <color name="black_50">#80000000</color>
+    <color name="white_20">#33FFFFFF</color>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- 垃圾桶主体 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#4A5568" />
+            <corners android:radius="4dp" />
+            <size android:width="30dp" android:height="40dp" />
+        </shape>
+    </item>
+    
+    <!-- 垃圾桶盖子 -->
+    <item android:top="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#2D3748" />
+            <corners android:radius="2dp" />
+            <size android:width="35dp" android:height="8dp" />
+        </shape>
+    </item>
+    
+    <!-- 垃圾桶手柄 -->
+    <item android:top="2dp" android:left="8dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#2D3748" />
+            <corners android:radius="1dp" />
+            <size android:width="4dp" android:height="4dp" />
+        </shape>
+    </item>
+    
+    <item android:top="2dp" android:right="8dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#2D3748" />
+            <corners android:radius="1dp" />
+            <size android:width="4dp" android:height="4dp" />
+        </shape>
+    </item>
+    
+</layer-list> 

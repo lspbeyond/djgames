@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C0C0C0"
+    android:padding="8dp">
+
+    <!-- 顶部工具栏 -->
+    <LinearLayout
+        android:id="@+id/toolbarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp"
+        android:background="#F0F0F0"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- 难度选择下拉框 -->
+        <Spinner
+            android:id="@+id/spinnerDifficulty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:minWidth="120dp" />
+
+        <!-- 占位空间 -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <!-- 铲子模式按钮 -->
+        <ImageButton
+            android:id="@+id/btnShovelMode"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/btn_mode_selector"
+            android:src="@drawable/btn_dig"
+            android:scaleType="centerInside"
+            android:contentDescription="挖雷模式" />
+
+        <!-- 插旗模式按钮 -->
+        <ImageButton
+            android:id="@+id/btnFlagMode"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/btn_mode_selector"
+            android:src="@drawable/btn_flag"
+            android:scaleType="centerInside"
+            android:contentDescription="插旗模式" />
+
+    </LinearLayout>
+
+    <!-- 游戏主体区域 - 使用frame作为顶部信息栏和游戏网格的背景边框 -->
+    <FrameLayout
+        android:id="@+id/gameMainLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/frame"
+        android:padding="12dp"
+        app:layout_constraintTop_toBottomOf="@id/toolbarLayout"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <!-- 顶部信息栏 -->
+            <LinearLayout
+                android:id="@+id/topInfoLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="8dp">
+
+                <!-- 地雷数量显示 -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="剩余地雷"
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <com.gamecollection.mine.DigitSpriteView
+                        android:id="@+id/digitMineCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <!-- 表情/重新开始按钮：根据状态替换图片 -->
+                <ImageButton
+                    android:id="@+id/btnRestart"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="2dp"
+                    android:background="@drawable/btn_background"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/start"
+                    android:contentDescription="重新开始" />
+
+                <!-- 计时器显示 -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="时间"
+                        android:textColor="#000000"
+                        android:textSize="12sp" />
+
+                    <com.gamecollection.mine.DigitSpriteView
+                        android:id="@+id/digitTimer"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- 游戏网格区域 -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginTop="22dp">
+
+                <ScrollView
+                    android:id="@+id/gameScrollView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <com.gamecollection.mine.MineGameView
+                        android:id="@+id/mineGameView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="top|center_horizontal" />
+
+                </ScrollView>
+
+                <!-- 插旗模式蒙层 -->
+                <View
+                    android:id="@+id/flagModeOverlay"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#44FF0000"
+                    android:visibility="gone" />
+
+            </FrameLayout>
+
+        </LinearLayout>
+    </FrameLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

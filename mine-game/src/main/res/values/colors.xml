@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mine_game_background">#FFFFFF</color>
+    <color name="mine_cell_revealed">#E0E0E0</color>
+    <color name="mine_cell_unrevealed">#BDBDBD</color>
+    <color name="mine_cell_flagged">#FF5722</color>
+</resources>

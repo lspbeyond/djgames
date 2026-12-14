@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- 小鸟身体 -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M8,12 Q8,8 12,8 Q16,8 16,12 Q16,16 12,16 Q8,16 8,12 Z" />
+    
+    <!-- 小鸟翅膀 -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M10,10 Q14,9 14,12 Q14,14 10,13 Z" />
+    
+    <!-- 小鸟眼睛 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M13,8.5 Q14.5,8.5 14.5,10 Q14.5,11.5 13,11.5 Q11.5,11.5 11.5,10 Q11.5,8.5 13,8.5 Z" />
+    
+    <!-- 小鸟嘴巴 -->
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M16,12 L18,11 L18,13 Z" />
+</vector> 

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 游戏主题颜色 -->
+    <color name="game_background">#F5F5F5</color>
+    <color name="game_info_background">#2C3E50</color>
+    <color name="game_status_background">#34495E</color>
+    <color name="game_control_background">#ECF0F1</color>
+    <color name="game_canvas_background">#000000</color>
+    
+    <!-- 文字颜色 -->
+    <color name="game_text_color">#FFFFFF</color>
+    <color name="game_status_color">#E74C3C</color>
+    
+    <!-- 按钮颜色 -->
+    <color name="game_button_green">#27AE60</color>
+    <color name="game_button_orange">#F39C12</color>
+    <color name="game_button_red">#E74C3C</color>
+    <color name="game_button_blue">#3498DB</color>
+    
+    <!-- 游戏元素颜色 -->
+    <color name="game_player_color">#3498DB</color>
+    <color name="game_enemy_color">#E74C3C</color>
+    <color name="game_item_color">#F1C40F</color>
+    <color name="game_grid_color">#BDC3C7</color>
+</resources> 

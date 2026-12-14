@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    
+    <!-- 背景圆形 -->
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M32,4 C49.67,4 64,18.33 64,36 C64,53.67 49.67,68 32,68 C14.33,68 0,53.67 0,36 C0,18.33 14.33,4 32,4 Z" />
+    
+    <!-- 方块平台 -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M8,48 L28,48 L28,56 L8,56 Z" />
+    
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M8,40 L28,40 L28,48 L8,48 Z" />
+    
+    <!-- 目标方块 -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M40,48 L56,48 L56,56 L40,56 Z" />
+    
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M40,40 L56,40 L56,48 L40,48 Z" />
+    
+    <!-- 小人 -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M18,34 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+    
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M15,37 L21,37 L21,44 L15,44 Z" />
+    
+    <!-- 跳跃轨迹线 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:fillType="nonZero"
+        android:pathData="M21,38 Q32,25 48,38" />
+    
+</vector> 

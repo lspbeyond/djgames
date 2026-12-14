@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="60"
+    android:viewportHeight="60">
+    
+    <!-- 猫咪身体 -->
+    <path
+        android:fillColor="#FFA726"
+        android:pathData="M30,50 Q20,50 20,35 Q20,20 30,20 Q40,20 40,35 Q40,50 30,50 Z" />
+    
+    <!-- 猫咪头部 -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M30,25 Q18,25 18,15 Q18,5 30,5 Q42,5 42,15 Q42,25 30,25 Z" />
+    
+    <!-- 猫耳朵 -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M22,10 L20,2 L26,8 Z" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M38,10 L34,2 L40,8 Z" />
+    
+    <!-- 猫耳朵内部 -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M23,8 L22,4 L25,7 Z" />
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M37,8 L35,4 L38,7 Z" />
+    
+    <!-- 猫眼睛背景 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,12 Q27,10 29,12 Q27,14 25,12 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,12 Q33,10 35,12 Q33,14 31,12 Z" />
+    
+    <!-- 猫眼珠 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M26,12 Q27,11 28,12 Q27,13 26,12 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M32,12 Q33,11 34,12 Q33,13 32,12 Z" />
+    
+    <!-- 猫鼻子 -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M30,16 L28,18 L32,18 Z" />
+    
+    <!-- 猫嘴巴 -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M30,18 Q26,22 22,18 M30,18 Q34,22 38,18" />
+    
+    <!-- 猫胡须 -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:pathData="M15,15 L22,16 M15,18 L22,18 M15,21 L22,20" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"
+        android:pathData="M38,16 L45,15 M38,18 L45,18 M38,20 L45,21" />
+    
+    <!-- 猫尾巴 -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M40,40 Q45,35 50,40 Q55,45 50,50 Q45,45 40,40 Z" />
+</vector> 

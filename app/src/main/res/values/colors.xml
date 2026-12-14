@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主要颜色 -->
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent_color">#FF4081</color>
+    
+    <!-- 背景颜色 -->
+    <color name="category_background">#F5F5F5</color>
+    <color name="game_grid_background">#FFFFFF</color>
+    
+    <!-- 分类相关颜色 -->
+    <color name="category_selected_background">#4CAF50</color>
+    <color name="category_selected_text">#FFFFFF</color>
+    <color name="category_normal_background">@color/transparent</color>
+    <color name="category_normal_text">#333333</color>
+    
+    <!-- 文字颜色 -->
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+    
+    <!-- 系统颜色 -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- 游戏图标背景渐变色 -->
+    <color name="game_icon_start">#F8F9FA</color>
+    <color name="game_icon_end">#E9ECEF</color>
+    
+    <!-- Flappy Bird专用颜色 -->
+    <color name="flappy_bird_start">#FFE0B2</color>
+    <color name="flappy_bird_end">#FFCC80</color>
+    
+    <!-- 2048专用颜色 -->
+    <color name="game2048_start">#E1F5FE</color>
+    <color name="game2048_end">#B3E5FC</color>
+</resources> 

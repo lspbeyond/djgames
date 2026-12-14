@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- 包含在备份中的数据 -->
+    <include domain="sharedpref" path="."/>
+    <include domain="database" path="."/>
+    
+    <!-- 排除在备份外的数据 -->
+    <exclude domain="database" path="temp.db"/>
+</full-backup-content> 

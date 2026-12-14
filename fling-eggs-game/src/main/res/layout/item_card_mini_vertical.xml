@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="24dp"
+    android:layout_height="36dp"
+    android:layout_marginBottom="2dp"
+    app:cardCornerRadius="3dp"
+    app:cardElevation="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_card_mini"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="1dp">
+
+        <!-- 花色 -->
+        <TextView
+            android:id="@+id/tvSuit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="♠"
+            android:textColor="@color/card_black"
+            android:textSize="6sp"
+            android:textStyle="bold" />
+
+        <!-- 点数 -->
+        <TextView
+            android:id="@+id/tvRank"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A"
+            android:textColor="@color/card_black"
+            android:textSize="5sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- 背景方形 -->
+    <path
+        android:fillColor="#BBADA0"
+        android:pathData="M3,5 Q3,3 5,3 L19,3 Q21,3 21,5 L21,19 Q21,21 19,21 L5,21 Q3,21 3,19 Z" />
+    
+    <!-- 数字2048 -->
+    <path
+        android:fillColor="#EDC22E"
+        android:pathData="M6,8 Q6,7 7,7 L17,7 Q18,7 18,8 L18,16 Q18,17 17,17 L7,17 Q6,17 6,16 Z" />
+    
+    <!-- 文字 -->
+    <path
+        android:fillColor="#776E65"
+        android:pathData="M8,12 L10,10 L10,11.5 L13,11.5 L13,10 L15,12 L13,14 L13,12.5 L10,12.5 L10,14 Z" />
+</vector> 

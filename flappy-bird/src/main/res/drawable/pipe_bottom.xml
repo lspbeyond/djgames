@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="400dp"
+    android:viewportWidth="80"
+    android:viewportHeight="400">
+    
+    <!-- 管道开口 -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M0,0 L80,0 L80,30 L0,30 Z" />
+    
+    <!-- 管道开口边框 -->
+    <path
+        android:strokeColor="#2E7D32"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M0,0 L80,0 L80,30 L0,30 Z" />
+    
+    <!-- 管道主体 -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M10,30 L70,30 L70,400 L10,400 Z" />
+    
+    <!-- 管道边框 -->
+    <path
+        android:strokeColor="#2E7D32"
+        android:strokeWidth="2"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M10,30 L70,30 L70,400 L10,400 Z" />
+    
+    <!-- 管道阴影 -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M62,30 L70,30 L70,400 L62,400 Z" />
+</vector> 

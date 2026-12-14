@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础应用主题 -->
+    <style name="Theme.GameCollection" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- 主要颜色 -->
+        <item name="colorPrimary">@color/primary_color</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent_color</item>
+        
+        <!-- 背景色 -->
+        <item name="android:windowBackground">@color/white</item>
+        
+        <!-- 状态栏颜色 -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+    
+    <!-- 无ActionBar的主题 -->
+    <style name="Theme.GameCollection.NoActionBar" parent="Theme.GameCollection">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    
+    <!-- AppBar覆盖主题 -->
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+    
+    <!-- Popup覆盖主题 -->
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources> 

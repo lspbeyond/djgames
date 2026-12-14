@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    
+    <!-- 六边形背景 -->
+    <path
+        android:fillColor="#FFCDD2"
+        android:pathData="M20,2 L30,8 L30,22 L20,28 L10,22 L10,8 Z" />
+    
+    <!-- 六边形边框 -->
+    <path
+        android:strokeColor="#F44336"
+        android:strokeWidth="3"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M20,2 L30,8 L30,22 L20,28 L10,22 L10,8 Z" />
+    
+    <!-- 阻挡标记 -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M20,6 L26,12 L26,18 L20,24 L14,18 L14,12 Z" />
+    
+    <!-- X标记 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M15,11 L25,19 M25,11 L15,19" />
+</vector> 

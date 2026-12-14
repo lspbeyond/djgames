@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#E8F5E8">
+
+    <!-- 顶部控制栏 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center"
+        android:background="#4CAF50"
+        android:elevation="4dp">
+
+        <!-- 步数显示 -->
+        <TextView
+            android:id="@+id/tv_moves"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="步数: 0"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:layout_marginEnd="24dp" />
+
+        <!-- 最少步数显示 -->
+        <TextView
+            android:id="@+id/tv_min_moves"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="最少: -"
+            android:textColor="@android:color/white"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+    <!-- 游戏视图 -->
+    <com.gamecollection.catgame.CatGameView
+        android:id="@+id/game_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+
+
+</LinearLayout> 

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="difficulty_levels">
+        <item>初级(9×9)</item>
+        <item>中级(12×12)</item>
+        <item>高级(12×16)</item>
+    </string-array>
+</resources>
